@@ -92,3 +92,15 @@ body:has(#workspaceNav:not([hidden])) #app { height: calc(100dvh - 64px); }
   .task-day-number span { font-size: 9px; }
   .task-calendar-toolbar .btn { padding-inline: 8px; }
 }
+
+.task-day.task-today {
+  background: color-mix(in srgb, var(--green) 16%, var(--bg-mantle));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--green) 55%, transparent);
+}
+.task-today .task-day-number[aria-current=date] {
+  color: var(--green);
+  background: transparent;
+}
+.task-today .task-day-number:hover {
+  background: color-mix(in srgb, var(--green) 10%, transparent);
+}

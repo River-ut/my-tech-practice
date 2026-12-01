@@ -179,7 +179,7 @@ export const Tasks = {
         ${monthCells(this.month).map(day => {
           const key = dateKey(day);
           const items = byDate.get(key) || [];
-          return `<div class="task-day ${day.getMonth() !== this.month.getMonth() ? 'task-other-month' : ''}">
+          return `<div class="task-day ${day.getMonth() !== this.month.getMonth() ? 'task-other-month' : ''} ${key === today ? 'task-today' : ''}">
             <button type="button" class="task-day-number" data-date="${key}" ${key === today ? 'aria-current="date"' : ''} aria-label="${key} 新建待办">${day.getDate()}<span aria-hidden="true">＋</span></button>
             ${items.map(task => {
               const status = calendarStatus(task, now);
